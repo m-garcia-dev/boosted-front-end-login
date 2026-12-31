@@ -15,10 +15,18 @@
 		"start": "wp-scripts start --webpack-copy-php"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^27.9.0"
+		"@wordpress/scripts": "^38.0.1"
 	},
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/ProgressionStudios/boosted-front-end-login"
+	},
+	"overrides": {
+		"svgo": {
+			"css-select": "^7.0.0",
+			"css-what": "^8.1.0"
+		},
+		"markdownlint-cli": "^0.50.1",
+		"katex": "^0.18.2"
 	}
 }
